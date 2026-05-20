@@ -1,0 +1,37 @@
+title: Cozystack AGL Backends
+description: >-
+  Two design drafts for adding Terraform support to Cozystack's
+  Application Generation Layer, plus a presentation deck.
+
+remote_theme: just-the-docs/just-the-docs
+
+url: https://kitsunoff.github.io
+baseurl: /cozystack-agl-backends
+
+permalink: pretty
+color_scheme: light
+search_enabled: true
+
+aux_links:
+  GitHub repo: https://github.com/kitsunoff/cozystack-agl-backends
+
+aux_links_new_tab: true
+
+heading_anchors: true
+
+footer_content: >-
+  Draft proposal · 2026 · maintained by
+  <a href="https://github.com/kitsunoff">kitsunoff</a>
+
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - README.md
+  - presentation.md
+  - .github
